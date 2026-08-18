@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collection | LIORA</title>
+<meta name="description" content="The LIORA Fall/Winter 2026 collection: occasion gowns and tailored ready-to-wear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { colors: {
+    ivory: "#f2e9e2", bordeaux: "#6b2737", gold: "#b08d57", plum: "#241620", taupe: "#c9b8ae"
+  }}}}
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-page="collection">
+
+<div data-include="partials/navbar.html"></div>
+
+<section class="pt-40 pb-16 max-w-4xl mx-auto px-6 md:px-10 text-center" data-aos="fade-up">
+  <p class="eyebrow mb-5">Fall/Winter 2026</p>
+  <h1 class="font-display text-4xl md:text-6xl leading-tight">The Bordeaux Line</h1>
+  <p class="mt-6 text-[15px] leading-loose max-w-xl mx-auto" style="color:#4a3a40">
+    Nine silhouettes in silk, wool crepe, and hand-dyed bordeaux,
+    each available ready-to-wear or made-to-measure.
+  </p>
+</section>
+
+<!-- FILTER LABELS (visual only, static portfolio piece) -->
+<div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-wrap gap-3 justify-center mb-14" data-aos="fade-up">
+  <span class="eyebrow px-4 py-2 border border-bordeaux" style="background:var(--bordeaux); color:var(--ivory)">All</span>
+  <span class="eyebrow px-4 py-2 border border-taupe">Occasion Wear</span>
+  <span class="eyebrow px-4 py-2 border border-taupe">Ready-to-Wear</span>
+  <span class="eyebrow px-4 py-2 border border-taupe">Outerwear</span>
+</div>
+
+<section class="max-w-7xl mx-auto px-6 md:px-10 pb-24">
+  <div class="grid md:grid-cols-3 gap-x-8 gap-y-16">
+
+    <div class="product-card overflow-hidden" data-aos="fade-up">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700&q=80" alt="The Bordeaux Slip Gown" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Occasion Wear</p>
+      <p class="font-display text-xl mb-1">The Bordeaux Slip Gown</p>
+      <p class="text-sm" style="color:#8a6f76">Silk charmeuse, bias-cut</p>
+    </div>
+
+    <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="80">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="The Ivory Tailored Coat" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Outerwear</p>
+      <p class="font-display text-xl mb-1">The Ivory Tailored Coat</p>
+      <p class="text-sm" style="color:#8a6f76">Double-faced wool</p>
+    </div>
+
+    <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="160">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=700&q=80" alt="The Gold-Thread Blouse" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Ready-to-Wear</p>
+      <p class="font-display text-xl mb-1">The Gold-Thread Blouse</p>
+      <p class="text-sm" style="color:#8a6f76">Silk, hand-embroidered cuff</p>
+    </div>
+
+    <div class="product-card overflow-hidden" data-aos="fade-up">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=700&q=80" alt="The Plum Wrap Dress" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Ready-to-Wear</p>
+      <p class="font-display text-xl mb-1">The Plum Wrap Dress</p>
+      <p class="text-sm" style="color:#8a6f76">Wool crepe</p>
+    </div>
+
+    <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="80">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700&q=80" alt="The Atelier Column Gown" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Occasion Wear</p>
+      <p class="font-display text-xl mb-1">The Atelier Column Gown</p>
+      <p class="text-sm" style="color:#8a6f76">Made-to-measure only</p>
+    </div>
+
+    <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="160">
+      <div class="overflow-hidden h-[440px]"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=700&q=80" alt="The Taupe Trench" class="w-full h-full object-cover"></div>
+      <p class="eyebrow mt-5 mb-1">Outerwear</p>
+      <p class="font-display text-xl mb-1">The Taupe Trench</p>
+      <p class="text-sm" style="color:#8a6f76">Cotton gabardine</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="py-20 text-center" style="background:var(--plum); color:var(--ivory)" data-aos="fade-up">
+  <p class="eyebrow eyebrow--light mb-5">Made-to-Measure</p>
+  <h2 class="font-display text-3xl md:text-4xl mb-8 max-w-xl mx-auto">Don't see your silhouette? We draft it from scratch.</h2>
+  <a href="contact.html" class="btn-outline !border-ivory !text-ivory hover:!bg-ivory hover:!text-plum">Book a Fitting</a>
+</section>
+
+<div data-include="partials/footer.html"></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

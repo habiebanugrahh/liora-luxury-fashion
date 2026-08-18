@@ -1,0 +1,168 @@
+/* ============================================================
+   LIORA | Luxury Feminine Fashion Boutique
+   Design tokens
+   Palette: warm ivory, deep bordeaux, antique gold, plum-black
+   Type: Fraunces (display, soft-curved serif) + Manrope (body)
+   Signature: hand-drawn "fabric fold" divider between sections,
+   echoing drape/tailoring, the boutique's own material language.
+   ============================================================ */
+
+:root {
+  --ivory: #f2e9e2;
+  --ivory-soft: #ede2d9;
+  --bordeaux: #6b2737;
+  --bordeaux-deep: #4a1a26;
+  --gold: #b08d57;
+  --gold-soft: #d4b483;
+  --plum: #241620;
+  --plum-soft: #3a2530;
+  --taupe: #c9b8ae;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Manrope", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--ivory);
+  color: var(--plum);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display { font-family: var(--font-display); }
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--bordeaux);
+}
+
+.eyebrow--light {
+  color: var(--gold-soft);
+}
+
+a { color: inherit; }
+
+/* Fabric-fold divider: a soft, asymmetric drape line used as the
+   consistent transition motif between sections. */
+.fold-divider {
+  width: 100%;
+  height: 64px;
+  display: block;
+}
+.fold-divider path {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 1.4;
+  opacity: 0.55;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ivory);
+  background: var(--bordeaux);
+  padding: 0.95rem 1.9rem;
+  border: 1px solid var(--bordeaux);
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.btn-primary:hover { background: var(--bordeaux-deep); }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--plum);
+  background: transparent;
+  padding: 0.9rem 1.85rem;
+  border: 1px solid var(--plum);
+  transition: background 0.35s ease, color 0.35s ease;
+}
+.btn-outline:hover { background: var(--plum); color: var(--ivory); }
+
+/* Curtain-parting reveal for hero imagery: two panels part like
+   drapery to unveil the image, echoing a fitting-room reveal. */
+.curtain-wrap { position: relative; overflow: hidden; }
+.curtain-panel {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 51%;
+  background: var(--plum);
+  z-index: 5;
+  transition: transform 1.15s cubic-bezier(0.65, 0, 0.15, 1);
+}
+.curtain-panel--l { left: 0; transform-origin: left; }
+.curtain-panel--r { right: 0; transform-origin: right; }
+.curtain-wrap.revealed .curtain-panel--l { transform: translateX(-100%); }
+.curtain-wrap.revealed .curtain-panel--r { transform: translateX(100%); }
+
+.nav-link {
+  position: relative;
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding-bottom: 2px;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -2px;
+  width: 0; height: 1px;
+  background: var(--gold);
+  transition: width 0.35s ease;
+}
+.nav-link:hover::after,
+.nav-link.active::after { width: 100%; }
+
+.product-card img { transition: transform 0.6s ease; }
+.product-card:hover img { transform: scale(1.045); }
+
+::selection { background: var(--bordeaux); color: var(--ivory); }
+
+/* Marquee ticker: continuous scrolling strip, an editorial fashion
+   convention (runway/press ticker) distinct from the grid-based
+   sections used elsewhere on the site. */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+.marquee-track span {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.6rem;
+  white-space: nowrap;
+  padding: 0 2.5rem;
+}
+.marquee-track span::after {
+  content: "\2022";
+  margin-left: 2.5rem;
+  color: var(--gold);
+}
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}

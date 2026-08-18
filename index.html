@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LIORA | Made-to-Measure Occasion Wear</title>
+<meta name="description" content="LIORA is a Jakarta atelier crafting made-to-measure occasion wear and ready-to-wear for the modern woman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: { extend: { colors: {
+      ivory: "#f2e9e2", bordeaux: "#6b2737", gold: "#b08d57", plum: "#241620", taupe: "#c9b8ae"
+    }}}
+  }
+</script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body data-page="home">
+
+<div data-include="partials/navbar.html"></div>
+
+<!-- HERO -->
+<section class="curtain-wrap pt-20 min-h-[92vh] flex items-end">
+  <div class="curtain-panel curtain-panel--l"></div>
+  <div class="curtain-panel curtain-panel--r"></div>
+  <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600&q=80"
+       alt="Model wearing a LIORA bordeaux silk gown"
+       class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-plum/80 via-plum/10 to-transparent"></div>
+  <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-10 pb-16 md:pb-24 w-full text-ivory">
+    <p class="eyebrow eyebrow--light mb-5">Fall/Winter 2026 · The Bordeaux Line</p>
+    <h1 class="font-display text-5xl md:text-7xl leading-[1.05] max-w-2xl mb-7">
+      Cut for the woman who enters the room first.
+    </h1>
+    <div class="flex flex-wrap gap-4">
+      <a href="collection.html" class="btn-primary">View Collection</a>
+      <a href="contact.html" class="btn-outline !border-ivory !text-ivory hover:!bg-ivory hover:!text-plum">Book a Fitting</a>
+    </div>
+  </div>
+</section>
+
+<svg class="fold-divider" viewBox="0 0 1200 64" preserveAspectRatio="none">
+  <path d="M0,32 C150,60 300,4 450,32 C600,60 750,4 900,32 C1000,50 1100,14 1200,32"/>
+</svg>
+
+<!-- INTRO / PHILOSOPHY -->
+<section class="max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28 grid md:grid-cols-2 gap-14 items-center">
+  <div data-aos="fade-right">
+    <p class="eyebrow mb-5">The Atelier</p>
+    <h2 class="font-display text-3xl md:text-4xl leading-snug mb-6">
+      Every seam is drawn before it is sewn.
+    </h2>
+    <p class="text-[15px] leading-loose mb-6" style="color:#4a3a40">
+      LIORA began as a single cutting table in a Kemang shophouse. Ten years on,
+      it remains a house of pattern-makers first, every silhouette drafted
+      by hand, fitted twice, and finished by the same seamstress who began it.
+      We do not chase trends; we draft for the body in front of us.
+    </p>
+    <a href="about.html" class="nav-link">Read Our Story →</a>
+  </div>
+  <div class="relative" data-aos="fade-left">
+    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=900&q=80"
+         alt="Atelier seamstress hand-finishing a bordeaux gown"
+         class="w-full h-[480px] object-cover">
+    <div class="absolute -bottom-6 -left-6 bg-bordeaux text-ivory px-7 py-5 hidden md:block">
+      <p class="font-display text-3xl">12+</p>
+      <p class="text-xs tracking-wider uppercase mt-1">Years Drafting</p>
+    </div>
+  </div>
+</section>
+
+<svg class="fold-divider" viewBox="0 0 1200 64" preserveAspectRatio="none">
+  <path d="M0,20 C200,50 350,10 550,34 C700,52 850,10 1000,30 C1080,42 1150,20 1200,28"/>
+</svg>
+
+<!-- FEATURED PIECES -->
+<section class="py-20 md:py-28" style="background:var(--ivory-soft)">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="flex items-end justify-between mb-14" data-aos="fade-up">
+      <div>
+        <p class="eyebrow mb-4">Selected Pieces</p>
+        <h2 class="font-display text-3xl md:text-4xl">This Season's Silhouettes</h2>
+      </div>
+      <a href="collection.html" class="hidden md:inline-flex nav-link">View All →</a>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="0">
+        <div class="overflow-hidden h-[420px]">
+          <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700&q=80" alt="The Bordeaux Slip Gown" class="w-full h-full object-cover">
+        </div>
+        <p class="eyebrow mt-5 mb-1">Occasion Wear</p>
+        <p class="font-display text-xl">The Bordeaux Slip Gown</p>
+      </div>
+      <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+        <div class="overflow-hidden h-[420px]">
+          <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="The Ivory Tailored Coat" class="w-full h-full object-cover">
+        </div>
+        <p class="eyebrow mt-5 mb-1">Ready-to-Wear</p>
+        <p class="font-display text-xl">The Ivory Tailored Coat</p>
+      </div>
+      <div class="product-card overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+        <div class="overflow-hidden h-[420px]">
+          <img src="https://images.unsplash.com/photo-1551803091-e20673f15770?w=700&q=80" alt="The Gold-Thread Blouse" class="w-full h-full object-cover">
+        </div>
+        <p class="eyebrow mt-5 mb-1">Ready-to-Wear</p>
+        <p class="font-display text-xl">The Gold-Thread Blouse</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE TICKER: structurally distinct from the grid sections above -->
+<section class="py-8 overflow-hidden border-y" style="background:var(--plum); border-color:var(--gold)" aria-label="Studio highlights">
+  <div class="marquee-track" style="color:var(--ivory)">
+    <span>Made-to-Measure Occasion Wear</span>
+    <span>Fitted Twice, Worn Once Right</span>
+    <span>Jakarta Atelier, Est. 2013</span>
+    <span>Silk. Wool Crepe. Bordeaux Silk.</span>
+    <span>Made-to-Measure Occasion Wear</span>
+    <span>Fitted Twice, Worn Once Right</span>
+    <span>Jakarta Atelier, Est. 2013</span>
+    <span>Silk. Wool Crepe. Bordeaux Silk.</span>
+  </div>
+</section>
+
+<!-- QUOTE / EDITORIAL BREAK -->
+<section class="py-24 md:py-32 text-center px-6" style="background:var(--plum); color:var(--ivory)" data-aos="fade-up">
+  <p class="font-display text-2xl md:text-4xl max-w-3xl mx-auto leading-relaxed">
+    “A LIORA piece is fitted twice: once to your body, once to the room you'll walk into.”
+  </p>
+  <p class="eyebrow eyebrow--light mt-8">Studio Note, Fitting Room 02</p>
+</section>
+
+<div data-include="partials/footer.html"></div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
